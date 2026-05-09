@@ -1,0 +1,42 @@
+/*
+ * print.css — Claude Design Flyer Finishing
+ *
+ * `finalize.py` が `<head>` に注入する印刷用 CSS のテンプレート。
+ * デフォルトでは `finalize.py` 内の DEFAULT_PRINT_CSS を使うが、
+ * このテンプレートを編集して読み込ませることでカスタマイズ可能。
+ */
+
+@page {
+  size: A4 portrait;
+  margin: 10mm;
+}
+
+@media print {
+  body {
+    font-family: 'Yu Gothic UI', 'Noto Sans JP', sans-serif;
+    line-height: 1.7;
+    letter-spacing: 0.02em;
+    color: #1F1A17;
+  }
+
+  h1, h2, h3 {
+    page-break-after: avoid;
+    letter-spacing: 0.04em;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+    page-break-inside: avoid;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: underline;
+  }
+
+  /* QR / 連絡先などのフッター帯を 1 ページ目末尾に固定したい場合 */
+  .flyer-footer {
+    page-break-inside: avoid;
+  }
+}

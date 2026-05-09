@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+.DS_Store
+node_modules/
+*.log
+*.pdf
+*.finalized.html
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
